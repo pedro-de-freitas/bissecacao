@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Método da Bisseção</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>Método da Bisseção</h1>
+
+        <div class="function">
+            <span>f(x) = x² + x - 2</span>
+        </div>
+
+        <div class="interval">
+            Intervalo inicial:
+            <strong>[-3, 0]</strong>
+        </div>
+
+        <section class="step">
+
+            <h2 id="stepTitle">Passo 0</h2>
+
+            <div class="calculation" id="calculation">
+                Clique em "Próximo passo" para começar.
+            </div>
+
+            <div class="values">
+
+                <div>
+                    <span>a</span>
+                    <strong id="valueA">-</strong>
+                </div>
+
+                <div>
+                    <span>b</span>
+                    <strong id="valueB">-</strong>
+                </div>
+
+                <div>
+                    <span>x</span>
+                    <strong id="valueX">-</strong>
+                </div>
+
+                <div>
+                    <span>f(x)</span>
+                    <strong id="valueFX">-</strong>
+                </div>
+
+            </div>
+
+            <div class="result" id="result">
+                Aguardando...
+            </div>
+
+        </section>
+
+        <button id="nextButton">
+            Próximo passo
+        </button>
+
+        <button id="resetButton">
+            Reiniciar
+        </button>
+
+        <h2 class="table-title">Tabela</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Iteração</th>
+                    <th>a</th>
+                    <th>b</th>
+                    <th>x</th>
+                    <th>f(a)</th>
+                    <th>f(b)</th>
+                    <th>f(x)</th>
+                </tr>
+            </thead>
+
+            <tbody id="tableBody"></tbody>
+
+        </table>
+
+    </main>
+
+    <script src="numeros.js"></script>
+
+</body>
+</html>
